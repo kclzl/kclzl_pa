@@ -9,5 +9,8 @@ wheels/
 # Secrets
 .env
 
+# vscode
+.vscode/
+
 # Virtual environments
 .venv
